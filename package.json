@@ -1,0 +1,19 @@
+{
+  "name": "concept-videos",
+  "version": "1.0.0",
+  "description": "This is my first node js project",
+  "license": "ISC",
+  "author": "sep",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "lite-server"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
